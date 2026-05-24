@@ -1,0 +1,18 @@
+[
+  {
+    "status_id": 1,
+    "status_name": "unpaid"
+  },
+  {
+    "status_id": 2,
+    "status_name": "paid"
+  },
+  {
+    "status_id": 3,
+    "status_name": "cancelled"
+  },
+  {
+    "status_id": 4,
+    "status_name": "partial"
+  }
+]

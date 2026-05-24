@@ -1,0 +1,40 @@
+[
+  {
+    "patient_user_id": 1,
+    "mrn": "MRN001",
+    "first_name": "Pat",
+    "last_name": "One",
+    "date_of_birth": null,
+    "gender": null,
+    "phone_number": null,
+    "emergency_contact_name": null,
+    "emergency_contact_phone": null,
+    "address_line1": null,
+    "address_line2": null,
+    "city": null,
+    "state_province": null,
+    "postal_code": null,
+    "country": null,
+    "created_at": "2026-04-17 03:44:29",
+    "updated_at": "2026-04-17 03:44:29"
+  },
+  {
+    "patient_user_id": 3,
+    "mrn": "00012",
+    "first_name": "Thaslima",
+    "last_name": "Salman",
+    "date_of_birth": "2010-09-18",
+    "gender": "Female",
+    "phone_number": null,
+    "emergency_contact_name": null,
+    "emergency_contact_phone": null,
+    "address_line1": null,
+    "address_line2": null,
+    "city": null,
+    "state_province": null,
+    "postal_code": null,
+    "country": null,
+    "created_at": "2026-04-17 06:14:45",
+    "updated_at": "2026-04-17 06:14:45"
+  }
+]

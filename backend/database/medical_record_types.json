@@ -1,0 +1,14 @@
+[
+  {
+    "record_type_id": 1,
+    "record_type_name": "general"
+  },
+  {
+    "record_type_id": 2,
+    "record_type_name": "lab"
+  },
+  {
+    "record_type_id": 3,
+    "record_type_name": "diagnosis"
+  }
+]

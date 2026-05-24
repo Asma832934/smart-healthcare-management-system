@@ -1,0 +1,14 @@
+[
+  {
+    "status_id": 1,
+    "status_name": "active"
+  },
+  {
+    "status_id": 2,
+    "status_name": "stopped"
+  },
+  {
+    "status_id": 3,
+    "status_name": "completed"
+  }
+]
